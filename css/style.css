@@ -1,10 +1,17 @@
 /* --- Styles de Base --- */
+html {
+    height: 100%;
+}
+
 body {
     font-family: 'Roboto', sans-serif;
     margin: 0;
     padding: 0;
     background-color: #F8F8F8; /* Fond légèrement gris */
     color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
 }
 
 /* --- 1 & 2. HEADER et Navigation --- */
@@ -95,6 +102,7 @@ body {
 /* --- 3. CONTENU PRINCIPAL --- */
 .main-content {
     padding: 98.8px 50px 20px; /* Espace pour le header fixe */
+    flex: 1;
 }
 
 .content-container {
@@ -303,4 +311,69 @@ input:checked + .slider:before {
     font-size: 18px;
     color: #555;
     margin-top: 5px;
+}
+
+/* --- FOOTER --- */
+.footer {
+    background-color: #F0D9CB;
+    color: #555;
+    padding: 20px 20px 15px;
+    margin-top: 40px;
+    border-top: 2px solid #4C2F98;
+    box-shadow: 0 -1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    max-width: 1200px;
+    margin: 0 auto 15px;
+}
+
+.footer-section h3 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #4C2F98;
+    margin-bottom: 8px;
+}
+
+.footer-section p {
+    font-size: 12px;
+    line-height: 1.4;
+    color: #555;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 5px;
+}
+
+.footer-section ul li a {
+    color: #4C2F98;
+    text-decoration: none;
+    font-size: 12px;
+    transition: color 0.3s ease;
+}
+
+.footer-section ul li a:hover {
+    color: #6B4BA8;
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 10px;
+    border-top: 1px solid #ddd;
+    font-size: 11px;
+    color: #555;
+}
+
+.footer-bottom p {
+    margin: 0;
 }
