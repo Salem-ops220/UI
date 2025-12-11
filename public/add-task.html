@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Your Page Title</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="bg-white min-h-screen flex flex-col">
+    <!-- Header placeholder -->
+    <div id="header-placeholder"></div>
+
+    <!-- Your page content here -->
+    <main class="flex-grow px-4 sm:px-6 md:px-10 py-6 md:py-8">
+         <div class="w-full max-w-md mx-auto bg-white border rounded-2xl shadow-lg p-6">
+
+  <h2 class="text-3xl font-['Inknut Antiqua'] font-extrabold text-center mb-6">
+    Ajouter une tache
+  </h2>
+
+  <!-- Nom du tache -->
+  <label class="font-medium flex items-center gap-2 mb-1">
+    <i class="fa-solid fa-text-height text-gray-600"></i> Nom du tache
+  </label>
+  <input 
+    type="text" 
+    placeholder="Ex: Preparer une presentation"
+    class="w-full mb-4 border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-purple-500 outline-none"
+  >
+
+  <!-- Description -->
+  <label class="font-medium flex items-center gap-2 mb-1">
+    <i class="fa-regular fa-note-sticky text-gray-600"></i> Description
+  </label>
+  <textarea 
+    placeholder="Ajouter plus de details sur la tache.."
+    class="w-full mb-4 border border-gray-300 rounded-lg px-4 py-2 h-20 focus:ring-2 focus:ring-purple-500 outline-none"
+  ></textarea>
+
+  <!-- Date limite -->
+  <label class="font-medium flex items-center gap-2 mb-1">
+    <i class="fa-regular fa-calendar text-gray-600"></i> Date Limite
+  </label>
+  <input 
+    type="text" 
+    placeholder="DD/MM/YY"
+    class="w-full mb-4 border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-purple-500 outline-none"
+  >
+
+  <!-- Priorité -->
+  <label class="font-medium flex items-center gap-2 mt-1 mb-2">
+    <i class="fa-regular fa-star text-gray-600"></i> Priorité
+  </label>
+
+  <div class="flex items-center gap-6 mb-4 text-gray-700">
+    <label class="flex items-center gap-2">
+      <input type="radio" name="prio" class="accent-purple-600"> Faible
+    </label>
+    <label class="flex items-center gap-2">
+      <input type="radio" name="prio" class="accent-purple-600" checked> Moyenne
+    </label>
+    <label class="flex items-center gap-2">
+      <input type="radio" name="prio" class="accent-purple-600"> Haute
+    </label>
+  </div>
+
+  <!-- Search Member -->
+  <div class="mb-3">
+    <div class="relative">
+      <i class="fa-solid fa-magnifying-glass absolute left-3 top-3 text-gray-400"></i>
+
+      <input 
+        type="text" 
+        placeholder="Rechercher ou ajouter un membre .."
+        class="w-full border border-gray-300 rounded-lg pl-10 pr-3 py-2 focus:ring-2 focus:ring-purple-500 outline-none"
+      >
+    </div>
+  </div>
+
+  <!-- Selected Member -->
+  <div class="flex items-center gap-3 bg-white border border-gray-300 rounded-lg p-2 mb-6">
+    <img src="/public/assets/jhon.png" class="w-10 h-10 rounded-full object-cover">
+    <span class="font-medium">Jhon Cina</span>
+    <button class="ml-auto text-gray-600 hover:text-black">
+      <i class="fa-solid fa-xmark text-lg"></i>
+    </button>
+  </div>
+
+  <!-- Buttons -->
+  <div class="flex justify-between mt-6">
+    <button class="border border-gray-400 text-gray-700 px-5 py-2 rounded-lg hover:bg-gray-100">
+      Annuler
+    </button>
+
+    <button class="bg-purple-600 text-white px-5 py-2 rounded-lg flex items-center gap-2 hover:bg-purple-700">
+      <i class="fa-solid fa-plus"></i>
+      Créer
+    </button>
+  </div>
+
+</div>
+
+    <!-- Footer placeholder -->
+    <div id="footer-placeholder"></div>
+
+    <!-- Component loader (must be at the end) -->
+    <script src="components/components.js"></script>
+
+    </main>
+       
+</body>
+</html>
