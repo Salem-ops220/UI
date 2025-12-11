@@ -1,23 +1,20 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  content: ["./public/*", "./src/*"],
+  content: ["./public/*.html", "./src/**/*.{html,js}"],
   theme: {
     extend: {
       colors: {
-        primary: "#314584",
-        secondary: "#ff3946",
-        tertiary: "#8e7578",
+        primary: "#1e3a8a",
+        secondary: "#9333ea",
       },
       fontFamily: {
-        body: ["Work Sans"],
+        sans: ["Arial", "sans-serif"],
+        inknut: ['Inknut Antiqua', "serif"],
       },
       fontSize: {
-        navSize: "24px",
-        heroSize: "74px",
-        pSize: "18px",
+        xxs: "0.65rem",
       },
     },
   },
   plugins: [],
 }
-
