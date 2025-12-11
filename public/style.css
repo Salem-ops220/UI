@@ -810,6 +810,26 @@ main {
   margin-bottom: 15px;
 }
 
+.add-member-form {
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+  margin-bottom: 20px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.input-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 6px;
+}
+
 .email-input-group {
   display: flex;
   gap: 10px;
