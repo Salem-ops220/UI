@@ -1,67 +1,207 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Campus Connect - Accueil</title>
-    <link rel="stylesheet" href="style.css"> 
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-</head>
-<body>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Campus Connect</title>
 
-    <div class="header-background">
-        <header class="header">
-            <div class="header-left">
-                <div class="logo-section">
-                    <img src="images/logo-icon.png" alt="Logo Campus Connect" class="logo-icon"> <h1>Campus Connect</h1>
-                </div>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="bg-white min-h-screen flex flex-col">
+
+    <!-- HEADER -->
+    <header class="w-full bg-[#e8c8b3] p-4 shadow">
+        <div class="flex items-center justify-between">
+            <!-- Logo -->
+            <div class="flex items-center space-x-3">
+                <img src="assets/logo.png" alt="Campus Connect" class="w-10 h-10" />
+                <span class="text-xl font-semibold">Campus Connect</span>
             </div>
 
-            <nav class="nav-links">
-                <a href="#"><span class="icon">🏠</span> Accueil</a>
-                <a href="#"><span class="icon">👥</span> Groupe De Révision</a>
-                <a href="#" class="active-link"><span class="icon">📈</span> Suivi Progrès</a>
-                <a href="#"><span class="icon">🌟</span> Motivation</a>
-                <a href="#"><span class="icon">👤</span> Profil</a>
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center gap-6">
+                <a class="nav-link" href="#">
+                    <img src="assets/accueil.svg" alt="icon accueil" class="w-5 h-5">
+                    Accueil
+                </a>
+                <a class="nav-link" href="#">
+                    <img src="assets/groups_2.svg" alt="icon groupe de révision" class="w-5 h-5">
+                    Groupe de Révision
+                </a>
+                <a class="nav-link" href="#">
+                    <img src="assets/suivi_progres.svg" alt="icon suivi progrès" class="w-5 h-5">
+                    Suivi Progrès
+                </a>
+                <a class="nav-link" href="#">
+                    <img src="assets/motivation.svg" alt="icon motivation" class="w-5 h-5">
+                    Motivation
+                </a>
+                <a class="nav-link" href="#">
+                    <img src="assets/User.svg" alt="User" class="w-5 h-5" />
+                    Profil
+                </a>
+                <img src="assets/profile_avatar.png" class="w-10 h-10 rounded-full border" />
             </nav>
-            
-            <div class="header-right">
-                <img src="images/Avatar.png" alt="Avatar Utilisateur" class="profile-avatar"> </div>
-        </header>
-    </div>
 
-    <main class="main-content">
-        <div class="content-container">
-            <!-- Page content will go here -->
+            <!-- Mobile: Avatar + Burger Button -->
+            <div class="flex items-center gap-3 md:hidden">
+                <img src="assets/profile_avatar.png" class="w-10 h-10 rounded-full border" />
+                <button id="burger-btn" class="p-2 rounded-lg hover:bg-[#d4b5a0] transition-colors">
+                    <!-- Hamburger Icon -->
+                    <svg id="burger-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                    <!-- Close Icon (hidden by default) -->
+                    <svg id="close-icon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
         </div>
+
+        <!-- Mobile Menu (hidden by default) -->
+        <nav id="mobile-menu" class="hidden md:hidden mt-4 pb-2 border-t border-[#d4b5a0] pt-4">
+            <div class="flex flex-col gap-4">
+                <a class="nav-link" href="#">
+                    <img src="assets/accueil.svg" alt="icon accueil" class="w-5 h-5">
+                    Accueil
+                </a>
+                <a class="nav-link" href="#">
+                    <img src="assets/groups_2.svg" alt="icon groupe de révision" class="w-5 h-5">
+                    Groupe de Révision
+                </a>
+                <a class="nav-link" href="#">
+                    <img src="assets/suivi_progres.svg" alt="icon suivi progrès" class="w-5 h-5">
+                    Suivi Progrès
+                </a>
+                <a class="nav-link" href="#">
+                    <img src="assets/motivation.svg" alt="icon motivation" class="w-5 h-5">
+                    Motivation
+                </a>
+                <a class="nav-link" href="#">
+                    <img src="assets/User.svg" alt="User" class="w-5 h-5" />
+                    Profil
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- PAGE CONTENT -->
+    <main class="flex-grow px-4 sm:px-6 md:px-10 py-6 md:py-8">
+
+        <!-- Classes ajoutées ici + drop-shadow-md -->
+        <h1 class="font-inknut text-2xl sm:text-3xl md:text-4xl font-extrabold mb-6 md:mb-10 drop-shadow-md">
+            Bonjour, Alex !
+        </h1>
+
+        <div class="flex flex-col lg:flex-row gap-6 lg:gap-10">
+
+            <!-- LEFT — ACTIVITÉS -->
+            <section class="card w-full lg:w-1/2">
+                <h2 class="card-title">Activités récentes du groupe</h2>
+
+                <!-- Activity 1 -->
+                <div class="activity-card">
+                    <span class="star">★</span>
+                    <p>Il y a 2h — Ahmed a terminé le cours de Programmation C++</p>
+                </div>
+
+                <!-- Activity 2 -->
+                <div class="activity-card">
+                    <span class="star">★</span>
+                    <p>Oussama a terminé son cours d'algo</p>
+                </div>
+
+                <!-- Load more -->
+                <button class="btn-primary mt-4 w-full">
+                    <span>⟳</span> Charger plus
+                </button>
+            </section>
+
+            <!-- RIGHT — MEMBRES -->
+            <section class="card w-full lg:w-1/2">
+                <h2 class="card-title">Membres du groupe</h2>
+
+                <div class="grid grid-cols-3 sm:grid-cols-5 gap-4 px-2 sm:px-5 mt-6">
+                    <div class="member">
+                        <img src="assets/ahmed.png" class="avatar" />
+                        <p>Ahmed</p>
+                    </div>
+                    
+                    <div class="member">
+                        <img src="assets/asma.png" class="avatar" />
+                        <p>Asma</p>
+                    </div>
+                    <div class="member">
+                        <img src="assets/oumaima.png" class="avatar" />
+                        <p class="text-sm sm:text-base">Oumaïma<br><span class="role text-xs">Administrateur</span></p>
+                    </div>
+                    <div class="member">
+                        <img src="assets/tom.png" class="avatar" />
+                        <p>TOM</p>
+                    </div>
+                    <div class="member">
+                        <img src="assets/ridha.png" class="avatar" />
+                        <p>Ridha</p>
+                    </div>
+                </div>
+
+                <button class="btn-primary mt-8 w-full">
+                    👁 Voir tout le groupe
+                </button>
+
+            </section>
+
+        </div>
+
     </main>
 
-    <footer class="footer">
-        <div class="footer-content">
-            <div class="footer-section">
-                <h3>Campus Connect</h3>
-                <p>Plateforme collaborative pour la révision et le suivi académique</p>
+    <!-- FOOTER -->
+    <footer class="w-full bg-[#e8c8b3] mt-10">
+        <div class="max-w-6xl mx-auto px-4 py-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                
+                <!-- Logo & Tagline -->
+                <div class="flex flex-col items-center md:items-start">
+                    <div class="flex items-center gap-2 mb-2">
+                        <img src="assets/logo.png" alt="Logo" class="w-8 h-8">
+                        <span class="font-bold text-lg text-gray-900">Campus Connect</span>
+                    </div>
+                    <p class="text-sm text-gray-700">Connectez, Apprenez, Réussissez.</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="flex flex-wrap justify-center gap-6 text-gray-800 text-sm font-medium">
+                    <a href="#" class="hover:text-purple-700 transition-colors">À propos</a>
+                    <a href="#" class="hover:text-purple-700 transition-colors">Aide</a>
+                    <a href="#" class="hover:text-purple-700 transition-colors">Confidentialité</a>
+                    <a href="#" class="hover:text-purple-700 transition-colors">Contact</a>
+                </div>
+
             </div>
-            <div class="footer-section">
-                <h3>Liens Utiles</h3>
-                <ul>
-                    <li><a href="#">À propos</a></li>
-                    <li><a href="#">Contact</a></li>
-                    <li><a href="#">Politique de confidentialité</a></li>
-                </ul>
+
+            <!-- Copyright -->
+            <div class="border-t border-[#d4b5a0] mt-6 pt-4 text-center">
+                <p class="text-gray-600 text-xs">© 2025 Campus Connect. Tous droits réservés.</p>
             </div>
-            <div class="footer-section">
-                <h3>Nous Suivre</h3>
-                <ul>
-                    <li><a href="#">Facebook</a></li>
-                    <li><a href="#">Twitter</a></li>
-                    <li><a href="#">Instagram</a></li>
-                </ul>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; 2025 Campus Connect. Tous droits réservés.</p>
         </div>
     </footer>
+
+    <!-- JavaScript for Burger Menu -->
+    <script>
+        const burgerBtn = document.getElementById('burger-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const burgerIcon = document.getElementById('burger-icon');
+        const closeIcon = document.getElementById('close-icon');
+
+        burgerBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            burgerIcon.classList.toggle('hidden');
+            closeIcon.classList.toggle('hidden');
+        });
+    </script>
+
 </body>
 </html>
